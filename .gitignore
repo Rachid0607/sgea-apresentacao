@@ -1,0 +1,18 @@
+node_modules
+.env
+.env.*
+!.env.example
+dist
+backups
+coverage
+test-results
+playwright-report
+*.log
+
+# extras do repositorio original
+.vercel
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+backend/previas-email/
+docs/lgpd/referencia/
